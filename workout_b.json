@@ -58,22 +58,24 @@
       ]
     },
     {
-      "type": "exercise",
+      "type": "sequence",
       "name": "Side Plank",
-      "sets": 3,
-      "detail": "30 sec hold/side",
-      "cue": "",
-      "restSeconds": 0,
-      "timed": true,
-      "durationSeconds": 30
+      "items": [
+        { "name": "Side Plank — Right", "detail": "30 sec hold", "cue": "Switch straight to the left — no rest, that's real recovery for this side.", "timed": true, "durationSeconds": 30, "restSeconds": 0 },
+        { "name": "Side Plank — Left", "detail": "30 sec hold", "cue": "Round done. Rest before the next round.", "timed": true, "durationSeconds": 30, "restSeconds": 25 },
+        { "name": "Side Plank — Right", "detail": "30 sec hold", "cue": "Switch straight to the left — no rest.", "timed": true, "durationSeconds": 30, "restSeconds": 0 },
+        { "name": "Side Plank — Left", "detail": "30 sec hold", "cue": "Round done. Rest before the next round.", "timed": true, "durationSeconds": 30, "restSeconds": 25 },
+        { "name": "Side Plank — Right", "detail": "30 sec hold", "cue": "Switch straight to the left — no rest.", "timed": true, "durationSeconds": 30, "restSeconds": 0 },
+        { "name": "Side Plank — Left", "detail": "30 sec hold", "cue": "Last round done.", "timed": true, "durationSeconds": 30, "restSeconds": 0 }
+      ]
     },
     {
       "type": "exercise",
       "name": "Pallof Press",
       "sets": 3,
       "detail": "10 reps/side",
-      "cue": "",
-      "restSeconds": 0
+      "cue": "Both sides load your core against rotation similarly, so switching isn't real rest here — take the rest between every side.",
+      "restSeconds": 25
     }
   ]
 }

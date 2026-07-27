@@ -51,7 +51,7 @@
       "sets": 3,
       "detail": "12 reps",
       "cue": "",
-      "restSeconds": 0
+      "restSeconds": 40
     },
     {
       "type": "exercise",
@@ -59,7 +59,7 @@
       "sets": 3,
       "detail": "45 sec hold",
       "cue": "",
-      "restSeconds": 0,
+      "restSeconds": 40,
       "timed": true,
       "durationSeconds": 45
     }
