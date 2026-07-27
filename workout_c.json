@@ -1,0 +1,63 @@
+{
+  "name": "Workout C",
+  "subtitle": "Hyrox Simulation + Wall Balls (Phase 2)",
+  "blocks": [
+    {
+      "type": "exercise",
+      "name": "Wall Balls",
+      "sets": 4,
+      "detail": "15 reps @ 20 lb",
+      "cue": "Essentially race weight (9kg ≈ 19.8 lb). Full squat, hip crease below knee, stand and throw in one motion, catch and flow into the next. If too much on rep 1, drop to 14 lb.",
+      "restSeconds": 75
+    },
+    {
+      "type": "exercise",
+      "name": "DB Thrusters",
+      "sets": 4,
+      "detail": "8 reps @ 2x20-25 lb",
+      "cue": "Full squat into an explosive overhead press in one motion.",
+      "restSeconds": 90
+    },
+    {
+      "type": "exercise",
+      "name": "Burpee Broad Jumps",
+      "sets": 5,
+      "detail": "10 m on turf",
+      "cue": "Chest to floor every rep, then a committed two-foot jump.",
+      "restSeconds": 60
+    },
+    {
+      "type": "sequence",
+      "name": "Reverse Brick",
+      "items": [
+        { "name": "Run", "detail": "500 m — hard effort", "cue": "Round 1. Straight into the SkiErg.", "restSeconds": 0 },
+        { "name": "SkiErg", "detail": "300 m — strong pace", "cue": "Hold technique when tired. Rest ~2 min.", "restSeconds": 120 },
+        { "name": "Run", "detail": "500 m — hard effort", "cue": "Round 2. Straight into the Row.", "restSeconds": 0 },
+        { "name": "Row", "detail": "300 m — strong pace", "cue": "Hold technique when tired. Rest ~2 min.", "restSeconds": 120 },
+        { "name": "Run", "detail": "500 m — hard effort", "cue": "Round 3. Straight into wall balls.", "restSeconds": 0 },
+        { "name": "Wall Balls", "detail": "15 reps (or 20 m Burpee Broad Jump)", "cue": "Last round of the reverse brick.", "restSeconds": 120 }
+      ]
+    },
+    {
+      "type": "circuit",
+      "name": "Mini-Hyrox Circuit",
+      "rounds": 4,
+      "restBetweenRounds": 90,
+      "stations": [
+        { "name": "Run", "detail": "500 m", "cue": "Straight into the sled." },
+        { "name": "Sled Push", "detail": "15 m @ 90 lb", "cue": "Straight into the row." },
+        { "name": "Row", "detail": "250 m", "cue": "Straight into wall balls." },
+        { "name": "Wall Balls", "detail": "15 reps @ 20 lb", "cue": "Straight into burpee broad jumps." },
+        { "name": "Burpee Broad Jumps", "detail": "10 m", "cue": "End of round." }
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Cooldown",
+      "sets": 1,
+      "detail": "3 min easy walk or spin, then stretch quads, hamstrings, calves",
+      "cue": "",
+      "restSeconds": 0
+    }
+  ]
+}

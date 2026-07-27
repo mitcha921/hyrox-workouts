@@ -1,0 +1,67 @@
+{
+  "name": "Workout A",
+  "subtitle": "Leg Drive + Ski Engine (Phase 2)",
+  "blocks": [
+    {
+      "type": "exercise",
+      "name": "Back Squat",
+      "sets": 4,
+      "detail": "6 reps @ 155-175 lb",
+      "cue": "Brace hard, hips below parallel, drive through mid-foot. If 155 feels rough, drop to 145-150 this session.",
+      "restSeconds": 120
+    },
+    {
+      "type": "exercise",
+      "name": "Sled Push",
+      "sets": 8,
+      "detail": "15 m @ 90 lb",
+      "cue": "Faster split each set. Stand-rest is real rest — take it.",
+      "restSeconds": 45
+    },
+    {
+      "type": "exercise",
+      "name": "Bulgarian Split Squat",
+      "sets": 4,
+      "detail": "8 reps/leg @ 2x25 lb",
+      "cue": "Back foot elevated, front shin near-vertical.",
+      "restSeconds": 90
+    },
+    {
+      "type": "exercise",
+      "name": "SkiErg Intervals",
+      "sets": 6,
+      "detail": "350 m",
+      "cue": "Full hip hinge, drive down and pull to your hips.",
+      "restSeconds": 45
+    },
+    {
+      "type": "circuit",
+      "name": "Compound Brick",
+      "rounds": 2,
+      "restBetweenRounds": 120,
+      "stations": [
+        { "name": "Sled Push", "detail": "15 m @ 90 lb", "cue": "Straight into the run — no rest." },
+        { "name": "Run", "detail": "200 m — hard effort", "cue": "Straight into SkiErg after this." },
+        { "name": "SkiErg", "detail": "250 m — strong pace", "cue": "Hold technique when you're tired." }
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Hanging Knee Raises",
+      "sets": 3,
+      "detail": "12 reps",
+      "cue": "",
+      "restSeconds": 0
+    },
+    {
+      "type": "exercise",
+      "name": "Plank",
+      "sets": 3,
+      "detail": "45 sec hold",
+      "cue": "",
+      "restSeconds": 0,
+      "timed": true,
+      "durationSeconds": 45
+    }
+  ]
+}

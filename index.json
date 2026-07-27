@@ -1,0 +1,7 @@
+{
+  "workouts": [
+    { "id": "workout_a", "name": "Workout A", "subtitle": "Leg Drive + Ski Engine", "file": "workout_a.json" },
+    { "id": "workout_b", "name": "Workout B", "subtitle": "Pull, Carry + Compromised Running", "file": "workout_b.json" },
+    { "id": "workout_c", "name": "Workout C", "subtitle": "Hyrox Simulation + Wall Balls", "file": "workout_c.json" }
+  ]
+}
