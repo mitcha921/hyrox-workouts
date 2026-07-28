@@ -22,10 +22,10 @@
     {
       "type": "exercise",
       "name": "Sled Push",
-      "sets": 8,
-      "detail": "15 m @ 90 lb",
-      "cue": "Faster split each set. Stand-rest is real rest — take it.",
-      "restSeconds": 45
+      "sets": 4,
+      "detail": "30 m @ 90 lb — down-and-back (15m out, swap poles, 15m straight back, continuous)",
+      "cue": "No stop mid-rep. Pace will drop on the back half — that's the point. Pole-swap is a brief transition, not rest.",
+      "restSeconds": 75
     },
     {
       "type": "exercise",
