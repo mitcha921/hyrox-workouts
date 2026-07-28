@@ -3,6 +3,15 @@
   "subtitle": "Leg Drive + Ski Engine (Phase 2)",
   "blocks": [
     {
+      "type": "sequence",
+      "name": "Warm-up",
+      "items": [
+        { "name": "Easy Cardio", "detail": "4 min easy SkiErg or bike", "cue": "", "restSeconds": 0 },
+        { "name": "Mobility", "detail": "10 leg swings/side (front-back, then side-side), 10 walking lunges, 15 bodyweight squats", "cue": "", "restSeconds": 0 },
+        { "name": "Squat Bar Warm-up Sets", "detail": "Empty bar x 8, then 95 lb x 5 (one 25/side), then 115 lb x 3 (25+10/side)", "cue": "Then load your working weight for the real sets.", "restSeconds": 0 }
+      ]
+    },
+    {
       "type": "exercise",
       "name": "Back Squat",
       "sets": 4,

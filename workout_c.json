@@ -3,6 +3,15 @@
   "subtitle": "Hyrox Simulation + Wall Balls (Phase 2)",
   "blocks": [
     {
+      "type": "sequence",
+      "name": "Warm-up",
+      "items": [
+        { "name": "Easy Cardio", "detail": "4 min easy jog or row", "cue": "", "restSeconds": 0 },
+        { "name": "Mobility", "detail": "10 leg swings/side, 10 air squats, 5 slow burpees", "cue": "", "restSeconds": 0 },
+        { "name": "Wall Ball Prep", "detail": "10 reps with the lightest ball available", "cue": "No rush — just grooving the squat-to-throw pattern and finding your spot on the wall.", "restSeconds": 0 }
+      ]
+    },
+    {
       "type": "exercise",
       "name": "Wall Balls",
       "sets": 4,

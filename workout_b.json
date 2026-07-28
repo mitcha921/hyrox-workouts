@@ -3,6 +3,16 @@
   "subtitle": "Pull, Carry + Compromised Running (Phase 2)",
   "blocks": [
     {
+      "type": "sequence",
+      "name": "Warm-up",
+      "items": [
+        { "name": "Easy Cardio", "detail": "4 min easy row", "cue": "", "restSeconds": 0 },
+        { "name": "Band Work", "detail": "Band pull-aparts 2x15, band face pulls 2x15", "cue": "", "restSeconds": 0 },
+        { "name": "Mobility", "detail": "10 leg swings/side, 10 walking lunges", "cue": "", "restSeconds": 0 },
+        { "name": "Light Farmers Carry", "detail": "1 down-and-back @ 2x30 lb", "cue": "", "restSeconds": 0 }
+      ]
+    },
+    {
       "type": "exercise",
       "name": "Bent-over Barbell Row",
       "sets": 4,
