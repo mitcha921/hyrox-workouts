@@ -7,7 +7,7 @@
       "name": "Warm-up",
       "items": [
         { "name": "Easy Cardio", "detail": "4 min easy row", "cue": "", "restSeconds": 0 },
-        { "name": "Band Work", "detail": "Band pull-aparts 2x15, band face pulls 2x15", "cue": "", "restSeconds": 0 },
+        { "name": "Cable Face Pulls", "detail": "2x15, light-moderate weight", "cue": "Rope attachment, pulley ~chest/eye height, pull apart toward your face, elbows high. Skip if no cable machine available.", "restSeconds": 0 },
         { "name": "Mobility", "detail": "10 leg swings/side, 10 walking lunges", "cue": "", "restSeconds": 0 },
         { "name": "Light Farmers Carry", "detail": "1 down-and-back @ 2x30 lb", "cue": "", "restSeconds": 0 }
       ]
