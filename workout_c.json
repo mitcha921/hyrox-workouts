@@ -50,14 +50,14 @@
     {
       "type": "circuit",
       "name": "Mini-Hyrox Circuit",
-      "rounds": 4,
+      "rounds": 3,
       "restBetweenRounds": 90,
       "stations": [
         { "name": "Run", "detail": "500 m", "cue": "Straight into the sled." },
         { "name": "Sled Push", "detail": "15 m @ 90 lb", "cue": "Straight into the row." },
-        { "name": "Row", "detail": "250 m", "cue": "Straight into wall balls." },
-        { "name": "Wall Balls", "detail": "15 reps @ 20 lb", "cue": "Straight into burpee broad jumps." },
-        { "name": "Burpee Broad Jumps", "detail": "10 m", "cue": "End of round." }
+        { "name": "Row", "detail": "250 m", "cue": "Straight into burpee broad jumps." },
+        { "name": "Burpee Broad Jumps", "detail": "10 m", "cue": "Straight into wall balls." },
+        { "name": "Wall Balls", "detail": "15 reps @ 20 lb", "cue": "End of round — race-realistic finish on wall balls." }
       ]
     },
     {
