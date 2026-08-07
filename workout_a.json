@@ -23,8 +23,8 @@
       "type": "exercise",
       "name": "Sled Push",
       "sets": 4,
-      "detail": "30 m @ 90 lb — down-and-back (15m out, swap poles, 15m straight back, continuous)",
-      "cue": "No stop mid-rep. Pace will drop on the back half — that's the point. Pole-swap is a brief transition, not rest.",
+      "detail": "30 m @ Tank M3, resistance Level 3 — down-and-back (15m out, U-turn, 15m straight back, continuous)",
+      "cue": "No stop mid-rep. Pace will drop on the back half — that's the point. U-turn is a brief transition, not rest.",
       "restSeconds": 75
     },
     {
@@ -49,7 +49,7 @@
       "rounds": 2,
       "restBetweenRounds": 120,
       "stations": [
-        { "name": "Sled Push", "detail": "15 m @ 90 lb", "cue": "Straight into the run — no rest." },
+        { "name": "Sled Push", "detail": "15 m @ Tank M3, resistance Level 3", "cue": "Straight into the run — no rest." },
         { "name": "Run", "detail": "200 m — hard effort", "cue": "Straight into SkiErg after this." },
         { "name": "SkiErg", "detail": "250 m — strong pace", "cue": "Hold technique when you're tired." }
       ]
