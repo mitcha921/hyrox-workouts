@@ -30,7 +30,7 @@
     {
       "type": "exercise",
       "name": "Bulgarian Split Squat",
-      "sets": 4,
+      "sets": 3,
       "detail": "8 reps/leg @ 2x25 lb",
       "cue": "Back foot elevated, front shin near-vertical.",
       "restSeconds": 90
@@ -61,16 +61,6 @@
       "detail": "12 reps",
       "cue": "",
       "restSeconds": 40
-    },
-    {
-      "type": "exercise",
-      "name": "Plank",
-      "sets": 3,
-      "detail": "45 sec hold",
-      "cue": "",
-      "restSeconds": 40,
-      "timed": true,
-      "durationSeconds": 45
     }
   ]
 }
