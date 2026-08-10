@@ -31,7 +31,7 @@
     {
       "type": "exercise",
       "name": "One-Arm Low Row",
-      "sets": 4,
+      "sets": 3,
       "detail": "10 reps/arm",
       "cue": "Reach forward, let the shoulder rotate in on the stretch, then drive the elbow back past your ribs. Don't twist through the core.",
       "restSeconds": 45
@@ -47,7 +47,7 @@
     {
       "type": "exercise",
       "name": "Farmers Carry",
-      "sets": 5,
+      "sets": 4,
       "detail": "50 m @ 2x50-55 lb",
       "cue": "Stand tall, shoulders back, quick steps, crush the handles.",
       "restSeconds": 75
@@ -58,10 +58,10 @@
       "items": [
         { "name": "Walking Lunges (front-rack)", "detail": "20 reps @ 2x20-25 lb", "cue": "Round 1 — DBs at shoulders. Straight into the run.", "restSeconds": 0 },
         { "name": "Run", "detail": "400 m — 5K effort", "cue": "Straight into the sled drag.", "restSeconds": 0 },
-        { "name": "Reverse Sled Drag", "detail": "2 down-and-backs @ Tank M3, resistance Level 3", "cue": "End of round 1. Walk 2 min.", "restSeconds": 120 },
+        { "name": "Reverse Sled Drag", "detail": "2 down-and-backs @ Tank M3, resistance Level 3", "cue": "End of round 1. Walk 90s.", "restSeconds": 90 },
         { "name": "Walking Lunges (front-rack)", "detail": "20 reps @ 2x20-25 lb", "cue": "Round 2. Straight into the run.", "restSeconds": 0 },
         { "name": "Run", "detail": "400 m — 5K effort", "cue": "Straight into the farmers carry.", "restSeconds": 0 },
-        { "name": "Farmers Carry", "detail": "40 m @ 2x50-55 lb", "cue": "End of round 2. Walk 2 min.", "restSeconds": 120 },
+        { "name": "Farmers Carry", "detail": "40 m @ 2x50-55 lb", "cue": "End of round 2. Walk 90s.", "restSeconds": 90 },
         { "name": "Walking Lunges (front-rack)", "detail": "20 reps @ 2x20-25 lb", "cue": "Round 3 — last one. Straight into the run.", "restSeconds": 0 },
         { "name": "Run", "detail": "400 m — 5K effort", "cue": "Straight into the sled drag.", "restSeconds": 0 },
         { "name": "Reverse Sled Drag", "detail": "2 down-and-backs @ Tank M3, resistance Level 3", "cue": "Last round done.", "restSeconds": 0 }
