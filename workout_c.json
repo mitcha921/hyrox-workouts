@@ -22,7 +22,7 @@
     {
       "type": "exercise",
       "name": "DB Thrusters",
-      "sets": 4,
+      "sets": 3,
       "detail": "8 reps @ 2x20-25 lb",
       "cue": "Full squat into an explosive overhead press in one motion.",
       "restSeconds": 90
@@ -30,7 +30,7 @@
     {
       "type": "exercise",
       "name": "Burpee Broad Jumps",
-      "sets": 5,
+      "sets": 4,
       "detail": "10 m on turf",
       "cue": "Chest to floor every rep, then a committed two-foot jump.",
       "restSeconds": 60
@@ -40,11 +40,11 @@
       "name": "Reverse Brick",
       "items": [
         { "name": "Run", "detail": "500 m — hard effort", "cue": "Round 1. Straight into the SkiErg.", "restSeconds": 0 },
-        { "name": "SkiErg", "detail": "300 m — strong pace", "cue": "Hold technique when tired. Rest ~2 min.", "restSeconds": 120 },
+        { "name": "SkiErg", "detail": "300 m — strong pace", "cue": "Hold technique when tired. Rest ~90s.", "restSeconds": 90 },
         { "name": "Run", "detail": "500 m — hard effort", "cue": "Round 2. Straight into the Row.", "restSeconds": 0 },
-        { "name": "Row", "detail": "300 m — strong pace", "cue": "Hold technique when tired. Rest ~2 min.", "restSeconds": 120 },
+        { "name": "Row", "detail": "300 m — strong pace", "cue": "Hold technique when tired. Rest ~90s.", "restSeconds": 90 },
         { "name": "Run", "detail": "500 m — hard effort", "cue": "Round 3. Straight into wall balls.", "restSeconds": 0 },
-        { "name": "Wall Balls", "detail": "15 reps (or 20 m Burpee Broad Jump)", "cue": "Last round of the reverse brick.", "restSeconds": 120 }
+        { "name": "Wall Balls", "detail": "15 reps (or 20 m Burpee Broad Jump)", "cue": "Last round of the reverse brick.", "restSeconds": 90 }
       ]
     },
     {
